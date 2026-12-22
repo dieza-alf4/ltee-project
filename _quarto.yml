@@ -1,0 +1,5 @@
+# Quarto settings for this project (lesson 07).
+project:
+  execute-dir: project
+  render:
+    - reports/*.qmd
