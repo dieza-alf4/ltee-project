@@ -43,10 +43,10 @@ A container image of the pipeline environment can be built from
 
 ## Hardware
 
-Any laptop from the last few years. Measured on 2026-10-24 (Apple M4 Max,
-4 cores): about 4 GB of disk for the software environments, 330 MB for the
-raw data and 200 MB for the results; the workflow takes under a minute and
-less than 1 GB of memory.
+Any laptop from the last few years. Measured on 2026-12-26 (Intel Core 5 210H,
+WSL2, 4 cores): about 4.2 GB of disk for the software environments, 333 MB for
+the raw data and 1.1 GB for the results (including the shell-script and Nextflow
+comparison runs); the Snakemake workflow takes under a minute.
 
 ## Outputs
 
